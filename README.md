@@ -33,5 +33,5 @@ Roll-a-Ball is a simple 3D physics-based game developed in Unity where the playe
 - Implementing frame-rate independent movement
 - Debugging and optimizing gameplay scripts
 
-## Screenshots / Video
-(Add gameplay video link here)
+## Video
+Game play: (https://drive.google.com/file/d/1fN4_XqNDM9PVrMhLtX_auWkt031SF9as/view?usp=sharing)
